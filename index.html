@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>La Cantina — Restaurante e Pizzaria em Guarajuba</title>
+  <meta name="description" content="Restaurante e pizzaria em Guarajuba, Camaçari. Pizzas, moqueca, peixes, massas e pratos da casa, à beira da lagoa. Delivery e retirada pelo WhatsApp, de terça a domingo a partir das 11h.">
+  <meta name="theme-color" content="#f0e8db">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="preload" href="/img/pizza-margherita.webp" as="image" type="image/webp" fetchpriority="high">
+</head>
+<body class="is-loading">
+  <a class="skip" href="#pedido" data-go="pedido" data-focus=".opt__link">Ir para o pedido</a>
+
+  <header class="nav" data-theme="claro">
+    <nav class="nav__links" aria-label="Seções">
+      <a class="lnk" href="#cardapio" data-go="cardapio" data-focus=".plate-hit">Cardápio</a>
+      <a class="lnk" href="#forno" data-go="forno">Horário</a>
+      <a class="lnk" href="#pedido" data-go="pedido" data-focus=".opt__link">Delivery</a>
+      <a class="lnk" href="#pedido" data-go="reservas" data-focus="#reservas .opt__link">Reservas</a>
+    </nav>
+    <p class="nav__hours">Ter a dom, a partir das 11h</p>
+  </header>
+
+  <main>
+    <!-- O palco: um pin só, do hero ao card de pedido. A pizza atravessa todas as cenas. -->
+    <section class="film" id="topo" aria-label="La Cantina: do forno à caixa">
+      <div class="stage">
+        <div class="stage__bg" aria-hidden="true"></div>
+
+        <!-- camadas de trás: a palavra, os nomes dos sabores e a janela (forno, massa, caixa) -->
+        <h1 class="word" data-rise><span class="word__in">Cantina</span></h1>
+
+        <div class="names" aria-hidden="true">
+          <p class="name" data-rise data-i="0"><span class="name__in">Margherita</span></p>
+          <p class="name" data-rise data-i="1"><span class="name__in">Marinara</span></p>
+          <p class="name" data-rise data-i="2"><span class="name__in">Calabresa</span></p>
+          <p class="name" data-rise data-i="3"><span class="name__in">4 queijos</span></p>
+          <p class="name" data-rise data-i="4"><span class="name__in">Portuguesa</span></p>
+        </div>
+
+        <div class="win" aria-hidden="true">
+          <div class="win__layer win__layer--forno"><img src="/img/forno.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--massa"><img src="/img/massa.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--kraft"></div>
+          <div class="win__layer win__layer--caixa"><img src="/img/caixa-base.webp" alt="" width="1200" height="1200" decoding="async"></div>
+          <i class="win__lip"></i>
+        </div>
+
+        <!-- a pizza: inteira, em fatias e no prato giratório do cardápio -->
+        <div class="pz" aria-hidden="true">
+          <i class="pz__shadow"></i>
+          <div class="pz__body">
+            <img class="pz__whole" src="/img/pizza-margherita.webp" alt="" width="1400" height="1400" decoding="async">
+            <div class="pz__slices"></div>
+            <div class="pz__cuts"><i></i><i></i><i></i><i></i></div>
+            <i class="pz__fire"></i>
+          </div>
+        </div>
+
+        <div class="platter" aria-hidden="true">
+          <div class="plate"><i class="plate__shadow"></i><img src="/img/pizza-margherita.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="/img/pizza-marinara.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="/img/pizza-calabresa.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="/img/pizza-4queijos.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="/img/pizza-portuguesa.webp" alt="" width="1400" height="1400" decoding="async"></div>
+        </div>
+
+        <!-- camadas da frente: a tampa da caixa e o card de pedido -->
+        <div class="lid" aria-hidden="true">
+          <div class="lid__flap">
+            <div class="lid__face lid__face--out"><span class="stamp">La Cantina</span><i class="lid__shade"></i></div>
+            <div class="lid__face lid__face--in"><i class="lid__shade"></i></div>
+          </div>
+        </div>
+
+        <!-- textos de cada cena (entram e saem por marco) -->
+        <div class="loader" aria-hidden="true">
+          <p class="loader__count"><span class="loader__num">0</span>&nbsp;%</p>
+          <p class="loader__cap">esquentando o forno</p>
+        </div>
+
+        <div class="hero">
+          <p class="hero__left side">Restaurante e pizzaria<br>à beira da lagoa<br>de Guarajuba.</p>
+          <p class="hero__right side">Delivery e retirada<br><a class="lnk" href="https://wa.me/5571996447344" target="_blank" rel="noopener">(71) 99644-7344</a></p>
+          <div class="cta-row"><a class="btn hero__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Fazer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+        </div>
+
+        <div class="corte">
+          <h2 class="corte__title title">Uma pizza,<br>oito fatias.</h2>
+          <p class="corte__text side">Sai do forno, passa na carretilha e chega inteira na mesa ou na caixa.</p>
+        </div>
+
+        <section class="menu" id="cardapio" aria-label="Cardápio">
+          <h2 class="sr-only">Cardápio: cinco sabores</h2>
+          <button class="plate-hit" type="button" aria-label="Girar o prato para o próximo sabor"></button>
+          <ol class="menu__list">
+            <li class="flavor" data-i="0">
+              <h3 class="sr-only">Margherita</h3>
+              <p class="flavor__step">Sabor 1 de 5</p>
+              <p class="flavor__desc side">Molho de tomate, muçarela, tomate e manjericão.</p>
+              <p class="flavor__price"><span>R$&nbsp;—</span><small>8 fatias</small></p>
+              <div class="cta-row"><a class="btn flavor__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Pedir margherita</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="1">
+              <h3 class="sr-only">Marinara</h3>
+              <p class="flavor__step">Sabor 2 de 5</p>
+              <p class="flavor__desc side">Molho de tomate, alho, orégano e azeite. Sem queijo.</p>
+              <p class="flavor__price"><span>R$&nbsp;—</span><small>8 fatias</small></p>
+              <div class="cta-row"><a class="btn flavor__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Pedir marinara</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="2">
+              <h3 class="sr-only">Calabresa</h3>
+              <p class="flavor__step">Sabor 3 de 5</p>
+              <p class="flavor__desc side">Muçarela, calabresa, cebola e azeitona.</p>
+              <p class="flavor__price"><span>R$&nbsp;—</span><small>8 fatias</small></p>
+              <div class="cta-row"><a class="btn flavor__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Pedir calabresa</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="3">
+              <h3 class="sr-only">Quatro queijos</h3>
+              <p class="flavor__step">Sabor 4 de 5</p>
+              <p class="flavor__desc side">Muçarela, gorgonzola, parmesão e provolone.</p>
+              <p class="flavor__price"><span>R$&nbsp;—</span><small>8 fatias</small></p>
+              <div class="cta-row"><a class="btn flavor__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Pedir 4 queijos</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="4">
+              <h3 class="sr-only">Portuguesa</h3>
+              <p class="flavor__step">Sabor 5 de 5</p>
+              <p class="flavor__desc side">Muçarela, presunto, ovo, cebola, ervilha e azeitona.</p>
+              <p class="flavor__price"><span>R$&nbsp;—</span><small>8 fatias</small></p>
+              <div class="cta-row"><a class="btn flavor__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Pedir portuguesa</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="forno" id="forno" aria-label="Forno">
+          <h2 class="forno__title title"><span class="forno__num">6</span> dias<br><em>por semana.</em></h2>
+          <p class="forno__text side">Terça a quinta, das 11h às 23h. Sexta a domingo e feriados, das 11h à meia-noite. Segunda, fechado.</p>
+        </section>
+
+        <section class="massa" aria-label="Cozinha">
+          <h2 class="massa__num" data-rise><span class="massa__in">Cozinha</span></h2>
+          <p class="massa__cap">além do forno de pizza</p>
+          <p class="massa__glass">Moqueca, peixe frito, bolinho de peixe, filé com fritas, massas, saladas e os sucos da casa. Almoço e jantar.</p>
+        </section>
+
+        <section class="order" id="pedido" aria-label="Pedido">
+          <div class="order__card">
+            <div class="order__head">
+              <span class="stamp order__stamp" aria-hidden="true">La Cantina</span>
+              <h2 class="order__title title">Como vai<br>ser hoje?</h2>
+            </div>
+            <ul class="order__opts">
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/5571996447344?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido%20para%20delivery." target="_blank" rel="noopener">
+                  <span class="opt__name">Delivery</span>
+                  <span class="opt__desc">Direto pelo WhatsApp, sem app.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/5571996447344?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido%20para%20retirar." target="_blank" rel="noopener">
+                  <span class="opt__name">Retirada</span>
+                  <span class="opt__desc">Peça pelo WhatsApp e retire no restaurante.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt" id="reservas">
+                <a class="opt__link" href="https://wa.me/5571996447344?text=Ol%C3%A1%21%20Quero%20reservar%20uma%20mesa." target="_blank" rel="noopener">
+                  <span class="opt__name">Reservar mesa</span>
+                  <span class="opt__desc">Terça a domingo, a partir das 11h.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <i class="stage__dim" aria-hidden="true"></i>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé: o espelho da hero. A palavra cresce atrás dos morros da gravura. -->
+  <footer class="rodape">
+    <div class="rodape__tear" aria-hidden="true"></div>
+    <div class="rodape__top">
+      <p class="rodape__lead title">Pede que<br>a gente assa.</p>
+      <a class="btn rodape__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Fazer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="rodape__info">
+      <p><span class="rodape__k">Horário</span>Ter a qui, 11h às 23h<br>Sex a dom e feriados, 11h à 0h</p>
+      <p><span class="rodape__k">Endereço</span>Rua Ilha do Meio Poente, s/n<br>Guarajuba, Camaçari, BA</p>
+      <p><span class="rodape__k">Pedidos</span><a class="lnk" href="https://wa.me/5571996447344" target="_blank" rel="noopener">(71) 99644-7344</a></p>
+      <p><span class="rodape__k">Siga</span><a class="lnk" href="https://www.instagram.com/lacantinaguarajuba/" target="_blank" rel="noopener">Instagram</a><span class="rodape__sep" aria-hidden="true">·</span><a class="lnk" href="https://wa.me/5571996447344" target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <div class="rodape__scene">
+      <p class="rodape__word" data-rise aria-hidden="true"><span class="rodape__in">Cantina</span></p>
+      <img class="rodape__land" src="/img/gravura.webp" alt="Gravura de campos, pés de tomate e uma casa com forno a lenha" width="2000" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="rodape__end">
+      <p>© 2026 La Cantina Restaurante e Pizzaria</p>
+      <a class="lnk" href="#topo" data-go="topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
